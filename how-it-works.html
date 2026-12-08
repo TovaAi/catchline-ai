@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>How it works — Catchline AI</title>
+  <meta name="description" content="How Catchline's AI voice receptionist works: speech recognition, a language model that understands and decides, and a natural voice that replies.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className = "js";</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Catchline AI home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="bracket" d="M11 5H5.5v30H11" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path class="bracket" d="M29 5h5.5v30H29" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g class="wave"><rect x="11.5" y="17" width="2.6" height="6" rx="1.3"/><rect x="15.1" y="13.5" width="2.6" height="13" rx="1.3"/><rect x="18.7" y="9" width="2.6" height="22" rx="1.3"/><rect x="22.3" y="12.5" width="2.6" height="15" rx="1.3"/><rect x="25.9" y="16" width="2.6" height="8" rx="1.3"/></g></svg><span class="brand-word">Catchline<small>AI</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-works.html" aria-current="page">How it works</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="impact.html">Impact</a></li>
+      <li class="nav-cta"><a href="demo.html">Book a demo</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-hero hero">
+  <div class="wrap">
+    <span class="eyebrow reveal">How it works</span>
+    <h1 class="reveal d1">The tech, explained <span class="hl">simply.</span></h1>
+    <p class="lead reveal d2">Catchline is a conversational AI voice agent on a cloud phone line. On every call it does three things over and over: it listens, it thinks, and it answers out loud. This page walks through each piece.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="flow-panel reveal">
+      <div class="flow" role="list" aria-label="Call flow: caller speaks, speech recognition, AI understands and decides, natural voice replies">
+        <div class="flow-node" role="listitem">
+          <div class="flow-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg></div>
+          <span class="k">01 · The caller</span>
+          <h3>Caller speaks</h3>
+          <p>A customer dials your normal number. The call is forwarded to Catchline's cloud phone line, which picks up right away.</p>
+          <code>"Hi, can I bring my car in for brakes Thursday?"</code>
+        </div>
+        <div class="flow-node" role="listitem">
+          <div class="flow-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h2M6 8v8M10 5v14"/><path d="M14 8h8M14 12h6M14 16h7"/></svg></div>
+          <span class="k">02 · Speech recognition</span>
+          <h3>Voice becomes text</h3>
+          <p>Automatic speech recognition (ASR) turns the caller's voice into text while they're still talking.</p>
+          <code>intent? → "brakes" · "Thursday"</code>
+        </div>
+        <div class="flow-node" role="listitem">
+          <div class="flow-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
+          <span class="k">03 · AI brain</span>
+          <h3>AI understands &amp; decides</h3>
+          <p>A large language model works out what the caller wants, checks your FAQs and calendar, and picks the next step: answer, book, transfer or take a message.</p>
+          <code>check_calendar(Thu) → 10:00 open</code>
+        </div>
+        <div class="flow-node" role="listitem">
+          <div class="flow-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></div>
+          <span class="k">04 · Voice</span>
+          <h3>A natural voice replies</h3>
+          <p>Text-to-speech (TTS) turns the reply into a natural-sounding voice, and the conversation keeps going.</p>
+          <code>"I have Thursday at 10. Want it?"</code>
+        </div>
+      </div>
+      <div class="flow-loop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 22l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3"/></svg> Steps 02–04 repeat on every turn until the caller is helped</div>
+      <div class="actions-row">
+        <span>Then it acts</span>
+        <div class="action-chips">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 15h3"/></svg> Books the appointment</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg> Texts you a summary</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Hands off to a human</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="15" r="3.2"/><circle cx="6" cy="5" r="2"/><path d="M17 11.8V7.5M15.6 6h2.8M7.4 6.4l7.2 6.4M14.3 17.2 10 20"/></svg> Syncs to HubSpot</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What happens on every call</span>
+      <h2>It doesn't just answer. <span class="hl">It does the follow-up.</span></h2>
+    </div>
+    <div class="features">
+      <article class="feature reveal">
+        <div class="feature-art">
+          <div class="mini-cal" aria-hidden="true">
+            <div class="row"><span class="t">9:00</span><span class="slot busy">Oil change · J. Kim</span></div>
+            <div class="row"><span class="t">10:00</span><span class="slot new">+ Brakes · Sam T. (new)</span></div>
+            <div class="row"><span class="t">11:00</span><span class="slot"></span></div>
+            <div class="row"><span class="t">12:00</span><span class="slot busy">Tire rotation · A. Ruiz</span></div>
+          </div>
+        </div>
+        <div>
+          <h3>Booking <span class="tier">Pro</span></h3>
+          <p>Catchline checks real availability and books straight into your calendar. Callers don't get "someone will call you back." They get a confirmed time.</p>
+        </div>
+      </article>
+      <article class="feature reveal d1">
+        <div class="feature-art">
+          <div class="mini-sms" aria-hidden="true">
+            <div class="bubble"><span class="tag">Call summary · 2:14 PM</span><br><b>Sam T.</b> booked brakes, Thu 10:00. Mentioned a squeal from the front left. Wants a text when the car's ready.</div>
+          </div>
+        </div>
+        <div>
+          <h3>Text summary</h3>
+          <p>After every call you get a short text: who called, what they wanted and what Catchline did about it. You'll know what happened without listening to voicemail.</p>
+        </div>
+      </article>
+      <article class="feature reveal">
+        <div class="feature-art">
+          <div class="handoff" aria-hidden="true">
+            <div class="node"><div class="circle ai"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>Catchline</div>
+            <div class="arrow"><span>warm transfer</span></div>
+            <div class="node"><div class="circle human"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>Your team</div>
+          </div>
+        </div>
+        <div>
+          <h3>Human handoff <span class="tier">Pro</span></h3>
+          <p>Some calls need a person. Catchline transfers the call to you or your on-call staff and tells you why. If no one's free, it takes a detailed message.</p>
+        </div>
+      </article>
+      <article class="feature reveal d1">
+        <div class="feature-art">
+          <div class="crm" aria-hidden="true">
+            <div class="crm-top"><span class="crm-av">ST</span><div><b>Sam T.</b><small>Contact · created by Catchline</small></div></div>
+            <div class="crm-row"><span>Source</span><span>Inbound call</span></div>
+            <div class="crm-row"><span>Last call</span><span>Today, 2:14 PM</span></div>
+            <div class="crm-row"><span>Status</span><span class="pill">Appointment booked</span></div>
+          </div>
+        </div>
+        <div>
+          <h3>HubSpot sync <span class="tier">Pro</span></h3>
+          <p>Every call creates or updates a contact in HubSpot's free CRM, with the call summary attached. Your customer list builds itself.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap transcript-grid">
+    <div class="reveal">
+      <span class="eyebrow">A sample call</span>
+      <h2>What a caller actually hears.</h2>
+      <p class="lead">A sample after-hours call to a fictional dental office, with notes on which part of the system is doing the work.</p>
+      <p class="muted" style="font-size:.9rem">Sample script for illustration. Brightside Family Dental is a fictional business.</p>
+    </div>
+    <div class="transcript reveal d1">
+      <div class="t-line ai"><span class="t-who">Catchline</span><div class="t-msg">Thanks for calling Brightside Family Dental. I'm the office's AI assistant, and I can book appointments or answer questions. How can I help?</div></div>
+      <div class="t-line ai"><span></span><span class="t-note">Discloses it's an AI, every call</span></div>
+      <div class="t-line"><span class="t-who">Caller</span><div class="t-msg">Hi, yeah, my daughter chipped a tooth at soccer. Can someone see her tomorrow?</div></div>
+      <div class="t-line ai"><span></span><span class="t-note">ASR → text · LLM flags "chipped tooth" as urgent</span></div>
+      <div class="t-line ai"><span class="t-who">Catchline</span><div class="t-msg">I'm sorry to hear that. I have an urgent slot tomorrow at 8:15 AM with Dr. Patel. Would that work?</div></div>
+      <div class="t-line"><span class="t-who">Caller</span><div class="t-msg">Yes, perfect.</div></div>
+      <div class="t-line ai"><span class="t-who">Catchline</span><div class="t-msg">You're booked for 8:15 tomorrow. I'll text you a confirmation. If she's in a lot of pain tonight, I can connect you with the on-call line. Would you like that?</div></div>
+      <div class="t-line ai"><span></span><span class="t-note">Calendar booked · offers a human handoff</span></div>
+      <div class="t-sys">Call ends → summary texted to office manager → contact updated in HubSpot</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">When calls get hard</span>
+      <h2>Confused, upset or unusual callers.</h2>
+      <p class="lead">This is the biggest open question for any AI receptionist, so we built clear rules for when Catchline should step aside.</p>
+    </div>
+    <div class="rules">
+      <div class="rule reveal"><span class="if">If the caller asks</span><h3>"Can I talk to a person?"</h3><p>Catchline transfers right away, with no arguing or looping back. If no one is available, it takes a detailed message.</p></div>
+      <div class="rule reveal d1"><span class="if">If it's urgent</span><h3>Emergencies jump the line</h3><p>Words like "leak," "no heat" or "bleeding" trigger your urgent route: the on-call phone, a priority text, or both.</p></div>
+      <div class="rule reveal d2"><span class="if">If it's unsure</span><h3>It doesn't guess</h3><p>When a question isn't covered by your info, Catchline says so and takes a message instead of making something up.</p></div>
+      <div class="rule reveal d3"><span class="if">If the caller is upset</span><h3>It slows down and hands off</h3><p>Frustration or repeated misunderstandings lead to a calm apology and a handoff to your team.</p></div>
+    </div>
+    <p class="callout reveal"><b>Honest note:</b> we don't yet know how comfortable every caller will feel talking to an AI. That's why Catchline always says it's an AI, and why a human is always one sentence away. We're testing this with real callers before launch.</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Under the hood</span>
+      <h2>Five building blocks.</h2>
+    </div>
+    <div class="stack">
+      <div class="reveal"><i>TELEPHONY</i><b>Cloud phone line</b><span>Receives forwarded calls and can transfer them to people.</span></div>
+      <div class="reveal d1"><i>ASR</i><b>Speech recognition</b><span>Turns spoken words into text in real time.</span></div>
+      <div class="reveal d2"><i>LLM</i><b>Language model</b><span>Understands intent, follows your rules and decides what to do.</span></div>
+      <div class="reveal d3"><i>TTS</i><b>Voice synthesis</b><span>Speaks replies in a natural, friendly voice.</span></div>
+      <div class="reveal"><i>INTEGRATIONS</i><b>Calendar + CRM</b><span>Books appointments and writes every call into HubSpot.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div class="reveal">
+      <h2>Hear it take a call.</h2>
+      <p>In a live demo we'll set Catchline up for a business like yours and call it together.</p>
+    </div>
+    <a class="btn btn--ink reveal d1" href="demo.html">Book a free demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="index.html" aria-label="Catchline AI home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><path class="bracket" d="M11 5H5.5v30H11" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path class="bracket" d="M29 5h5.5v30H29" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><g class="wave"><rect x="11.5" y="17" width="2.6" height="6" rx="1.3"/><rect x="15.1" y="13.5" width="2.6" height="13" rx="1.3"/><rect x="18.7" y="9" width="2.6" height="22" rx="1.3"/><rect x="22.3" y="12.5" width="2.6" height="15" rx="1.3"/><rect x="25.9" y="16" width="2.6" height="8" rx="1.3"/></g></svg><span class="brand-word">Catchline<small>AI</small></span></a>
+        <p class="footer-tag">Every call, caught.</p>
+        <p style="margin-top:.6rem;max-width:24rem">An AI voice receptionist for dental offices, auto shops, salons and home-service businesses.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="how-it-works.html">How it works</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="demo.html">Book a free demo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About &amp; AI ethics</a></li>
+          <li><a href="research.html">Technology research</a></li>
+          <li><a href="impact.html">Societal impact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="ai-credit">Built with help from Claude (Anthropic), an AI coding assistant.</p>
+      <p>Class project for BUS326 — Catchline AI is a fictional start-up.</p>
+      <p>Team: Seth Nelson, Lexi Jensen, Evan Murray. All prices are proposed figures for the class project.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
