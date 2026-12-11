@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>Try it — Catchline AI</title>
-  <meta name="description" content="Hear a sample call with the Catchline AI receptionist.">
+  <meta name="description" content="Talk to the Catchline AI receptionist.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
@@ -35,31 +35,31 @@
 <section class="page-hero hero" style="padding-bottom:clamp(2.5rem,5vw,4rem)">
   <div class="wrap">
     <h1>Try it out.</h1>
-    <p class="lead">Pretend you're calling Brightside Family Dental after hours. It's a made-up dentist office we use as our example.</p>
+    <p class="lead">Call Brightside Family Dental, a made-up dentist office. You'll be talking to our real AI receptionist.</p>
   </div>
 </section>
 
 <section class="section section--tight alt">
-  <div class="wrap try-wrap">
-    <div class="try-card" id="live-card" hidden>
-      <h2>Talk to the AI</h2>
-      <p style="margin-bottom:0">Click the call button in the bottom corner and allow your microphone. You can also type. This is a real AI, so it can make mistakes. Calls last up to 3 minutes. It runs on ElevenLabs. The audio isn't saved, but a written copy of the call is kept for up to 90 days, so please don't share private or health information.</p>
-    </div>
-
-    <div class="try-card">
-      <h2>Sample call</h2>
-      <p>Pick something to ask. This one is a script we wrote to show how a call would go. It isn't a live AI.</p>
-      <div class="call-log" id="call-log" role="log" aria-live="polite" aria-label="Sample call" tabindex="0"></div>
-      <div class="call-picks" id="call-picks" hidden>
-        <button class="btn btn--ghost btn--sm" type="button" data-call="book">Book a cleaning</button>
-        <button class="btn btn--ghost btn--sm" type="button" data-call="hours">Ask about hours</button>
-        <button class="btn btn--ghost btn--sm" type="button" data-call="person">Ask for a person</button>
-      </div>
-      <div class="call-foot">
-        <label><input type="checkbox" id="call-sound" checked> Play the voice</label>
-        <button class="btn btn--ghost btn--sm" type="button" id="call-again" hidden>Start over</button>
-      </div>
-      <noscript><p>You need JavaScript turned on to play the sample call.</p></noscript>
+  <div class="wrap">
+    <div class="call-panel" id="call-panel" data-state="idle">
+      <div class="call-orb" id="call-orb" aria-hidden="true"></div>
+      <p class="call-status" id="call-status" role="status" aria-live="polite">Ready to call</p>
+      <p class="call-sub" id="call-sub">Press the button and allow your microphone.</p>
+      <button class="btn call-btn" type="button" id="call-btn" disabled>Start call</button>
+      <p class="call-error" id="call-error" role="alert" hidden></p>
+      <ul class="call-hints" aria-label="Things to try">
+        <li>"I need a cleaning."</li>
+        <li>"Do you take my insurance?"</li>
+        <li>"Can I talk to a real person?"</li>
+      </ul>
+      <div class="call-log" id="call-log" role="log" aria-label="What was said" tabindex="0" hidden></div>
+      <form class="call-type" id="call-type" hidden>
+        <label class="skip" for="call-text">Type a message</label>
+        <input id="call-text" type="text" autocomplete="off" placeholder="Or type here">
+        <button class="btn btn--ghost" type="submit">Send</button>
+      </form>
+      <p class="call-fine">This is a real AI, so it can make mistakes. Calls last up to 3 minutes. It runs on ElevenLabs. The audio isn't saved, but a written copy of the call is kept for up to 90 days, so please don't share private or health information.</p>
+      <noscript><p>You need JavaScript turned on to make a call.</p></noscript>
     </div>
   </div>
 </section>
@@ -100,6 +100,7 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script src="https://unpkg.com/@elevenlabs/client@1.41.0/dist/lib.iife.js"></script>
 <script src="js/try-it.js"></script>
 </body>
 </html>

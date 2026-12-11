@@ -591,16 +591,26 @@ h3 { font-size: clamp(1.2rem, 1.8vw, 1.42rem); line-height: 1.2; letter-spacing:
 
 /* ---------- Try It page ---------- */
 [hidden] { display: none !important; }
-.try-wrap { max-width: 680px; display: grid; gap: 1.5rem; }
-.try-card { background: var(--white); border-radius: var(--radius); padding: clamp(1.4rem, 4vw, 2.2rem); }
-.try-card h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0 0 .4rem; }
-.try-card > p { color: var(--text-2); margin: 0 0 1.2rem; }
-.call-log { height: 380px; overflow-y: auto; background: var(--gray); border-radius: var(--radius-sm); padding: 1.1rem; display: flex; flex-direction: column; gap: .7rem; }
+.call-panel { max-width: 720px; margin: 0 auto; background: var(--white); border-radius: var(--radius); padding: clamp(1.6rem, 5vw, 3rem); text-align: center; }
+.call-orb { width: 168px; height: 168px; margin: .5rem auto 1.4rem; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #7fb8ff, var(--blue) 55%, #003d80);
+  box-shadow: 0 18px 50px rgba(0,113,227,.28); transition: transform .12s linear, filter .3s; filter: saturate(.6) brightness(1.05); }
+.call-panel[data-state="live"] .call-orb { filter: none; }
+.call-status { font-size: 1.15rem; font-weight: 600; margin: 0 0 .3rem; }
+.call-sub { color: var(--text-2); margin: 0 0 1.6rem; }
+.call-btn { font-size: 1.15rem; padding: 1rem 2.2rem; min-width: 210px; }
+.call-btn--end { background: var(--text); border-color: var(--text); }
+.call-btn--end:hover { background: #000; }
+.call-hints { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; list-style: none; padding: 0; margin: 1.6rem 0 0; }
+.call-hints li { background: var(--gray); border-radius: 980px; padding: .45rem .95rem; font-size: .92rem; color: var(--text-2); }
+.call-log { margin-top: 1.8rem; max-height: 380px; overflow-y: auto; background: var(--gray); border-radius: var(--radius-sm); padding: 1.1rem; display: flex; flex-direction: column; gap: .7rem; text-align: left; }
 .call-line { margin: 0; max-width: 84%; padding: .7rem 1rem; border-radius: 18px; background: var(--white); font-size: 1rem; line-height: 1.4; }
 .call-line b { display: block; font-size: .78rem; font-weight: 600; color: var(--text-2); margin-bottom: .1rem; }
 .call-line--me { align-self: flex-end; background: var(--blue); color: #fff; }
 .call-line--me b { color: #fff; }
-.call-line--sms { max-width: 100%; border: 1px solid var(--hair); }
-.call-picks { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
-.call-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; min-height: 44px; color: var(--text-2); font-size: .95rem; }
-.call-foot label { display: flex; align-items: center; gap: .5rem; cursor: pointer; }
+.call-type { display: flex; gap: .6rem; margin-top: 1rem; }
+.call-type input { flex: 1; min-width: 0; font: inherit; padding: .75rem 1.1rem; border-radius: 980px; border: 1px solid var(--hair); background: var(--white); color: var(--text); }
+.call-type input:focus { outline: 2px solid var(--blue); outline-offset: 1px; }
+.call-error { color: #c4001a; margin: 1rem 0 0; }
+.call-fine { color: var(--text-3); font-size: .85rem; margin: 1.6rem auto 0; max-width: 34rem; }
+@media (prefers-reduced-motion: reduce) { .call-orb { transition: none; } }
