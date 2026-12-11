@@ -1,8 +1,8 @@
 /* Catchline AI: Try It page.
-   1) LIVE AI: paste the ElevenLabs agent ID below. It is a public ID, not a secret key.
+   1) LIVE AI: the ElevenLabs agent ID is below. It is a public ID, not a secret key.
       Never put an ElevenLabs API key in this file, because anyone can read it.
    2) SAMPLE CALL: a scripted call that works without any AI service. */
-var ELEVENLABS_AGENT_ID = "YOUR_AGENT_ID";   // <-- paste the agent ID here (starts with agent_)
+var ELEVENLABS_AGENT_ID = "agent_5601m9k3akw5e4xsdqzmnnkvwp8j";
 
 (function () {
   "use strict";
