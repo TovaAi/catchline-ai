@@ -79,6 +79,7 @@ var ELEVENLABS_AGENT_ID = "agent_5601m9k3akw5e4xsdqzmnnkvwp8j";
       stream.getTracks().forEach(function (t) { t.stop(); });
       return lib.Conversation.startSession({
         agentId: ELEVENLABS_AGENT_ID,
+        connectionType: "websocket",   /* the website-only rule needs this; the other type got dropped */
         onConnect: function () {
           live = true;
           clearTimeout(timer);
