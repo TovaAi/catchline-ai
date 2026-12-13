@@ -1,3 +1,4 @@
+/* @elevenlabs/client 1.41.0 (MIT). Patched by Catchline: the audio unlock that normally runs only on iPhone/iPad runs on every device. */
 var ElevenLabsClient = (function(exports) {
 	Object.defineProperty(exports, Symbol.toStringTag, { value: "Module" });
 	//#region src/utils/BaseConnection.ts
@@ -27644,7 +27645,7 @@ registerProcessor("audioConcatProcessor@e5742d9d56cdbf62", AudioConcatProcessor)
 	*/
 	const INTERRUPT_FADE_MS = 150;
 	function maybePrimeIosPlayback({ sampleRate, format, worklet, audioElement }) {
-		if (!isIosDevice()) return;
+		/* Catchline: prime playback on every device, not only iOS, so desktop Safari/Chrome play the voice. */
 		const primeFrameCount = Math.floor(sampleRate * 100 / 1e3);
 		const silentBuffer = format === "ulaw" ? new Uint8Array(primeFrameCount).fill(255) : new Int16Array(primeFrameCount);
 		worklet.port.postMessage({
@@ -28441,7 +28442,7 @@ registerProcessor("rawAudioProcessor@934df7d37ace6c88", RawAudioProcessor);
 	}
 	/** Unlock iOS audio during a user gesture. No-op on non-iOS. */
 	function unlockIosAudioForSession() {
-		if (!isIosDevice() || stashedAudioContext) return;
+		if (stashedAudioContext) return;   /* Catchline: unlock audio on every device */
 		const ctx = new AudioContext();
 		unlockAudioContext(ctx);
 		stashedAudioContext = ctx;
@@ -28453,7 +28454,7 @@ registerProcessor("rawAudioProcessor@934df7d37ace6c88", RawAudioProcessor);
 	* (such as the convai widget) that `await` before `Conversation.startSession`.
 	*/
 	function installIosAudioUnlockListener() {
-		if (!isIosDevice() || unlockListenerInstalled || typeof document === "undefined") return;
+		if (unlockListenerInstalled || typeof document === "undefined") return;   /* Catchline: every device */
 		unlockListenerInstalled = true;
 		const onUserGesture = () => {
 			unlockIosAudioForSession();
