@@ -8,7 +8,7 @@
   <meta name="description" content="Talk to the Catchline AI receptionist.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=3">
   <script>document.documentElement.className = "js";</script>
 </head>
 <body>
@@ -35,29 +35,40 @@
 <section class="page-hero hero" style="padding-bottom:clamp(2.5rem,5vw,4rem)">
   <div class="wrap">
     <h1>Try it out.</h1>
-    <p class="lead">Call Brightside Family Dental, a made-up dentist office. You'll be talking to our real AI receptionist.</p>
+    <p class="lead">Call Brightside Family Dental, a made-up dentist office. It works like a normal phone call, but you're talking to our real AI receptionist.</p>
   </div>
 </section>
 
 <section class="section section--tight alt">
   <div class="wrap">
-    <div class="call-panel" id="call-panel" data-state="idle">
-      <div class="call-orb" id="call-orb" aria-hidden="true"></div>
-      <p class="call-status" id="call-status" role="status" aria-live="polite">Ready to call</p>
-      <p class="call-sub" id="call-sub">Press the button and allow your microphone.</p>
-      <button class="btn call-btn" type="button" id="call-btn" disabled>Start call</button>
+    <div class="phone-demo">
+      <div class="phone" id="call-panel" data-state="idle">
+        <div class="phone-screen">
+          <div class="phone-avatar" id="call-orb" aria-hidden="true">BD</div>
+          <h2 class="phone-name">Brightside Family Dental</h2>
+          <p class="phone-time" id="call-time" aria-hidden="true">Tap the green button to call</p>
+          <p class="sr-only" id="call-status" role="status" aria-live="polite">Ready to call</p>
+          <div class="phone-captions" id="call-log" role="log" aria-label="Captions" tabindex="0" hidden><p class="phone-captions-empty">Captions will show here.</p></div>
+          <form class="phone-type" id="call-type" hidden>
+            <label class="sr-only" for="call-text">Type a message</label>
+            <input id="call-text" type="text" autocomplete="off" placeholder="Type a message">
+            <button type="submit">Send</button>
+          </form>
+          <div class="phone-keys">
+            <button type="button" class="phone-key" id="key-mute" aria-pressed="false" disabled><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg></span>mute</button>
+            <button type="button" class="phone-key" id="key-type" aria-pressed="false" disabled><span><svg viewBox="0 0 24 24" aria-hidden="true" class="dots"><circle cx="6" cy="5" r="1.6"/><circle cx="12" cy="5" r="1.6"/><circle cx="18" cy="5" r="1.6"/><circle cx="6" cy="11" r="1.6"/><circle cx="12" cy="11" r="1.6"/><circle cx="18" cy="11" r="1.6"/><circle cx="6" cy="17" r="1.6"/><circle cx="12" cy="17" r="1.6"/><circle cx="18" cy="17" r="1.6"/><circle cx="12" cy="22" r="1.6"/></svg></span>type</button>
+            <button type="button" class="phone-key" id="key-cc" aria-pressed="false"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M6.5 11h4M13 11h4.5M6.5 15h7"/></svg></span>captions</button>
+          </div>
+          <button class="phone-call" type="button" id="call-btn" aria-label="Start call" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></button>
+        </div>
+      </div>
+      <p class="call-sub" id="call-sub">Your browser will ask to use your microphone.</p>
       <p class="call-error" id="call-error" role="alert" hidden></p>
       <ul class="call-hints" aria-label="Things to try">
         <li>"I need a cleaning."</li>
         <li>"Do you take my insurance?"</li>
         <li>"Can I talk to a real person?"</li>
       </ul>
-      <div class="call-log" id="call-log" role="log" aria-label="What was said" tabindex="0" hidden></div>
-      <form class="call-type" id="call-type" hidden>
-        <label class="skip" for="call-text">Type a message</label>
-        <input id="call-text" type="text" autocomplete="off" placeholder="Or type here">
-        <button class="btn btn--ghost" type="submit">Send</button>
-      </form>
       <p class="call-fine">This is a real AI, so it can make mistakes. Calls last up to 3 minutes. It runs on ElevenLabs. The audio isn't saved, but a written copy of the call is kept for up to 90 days, so please don't share private or health information.</p>
       <noscript><p>You need JavaScript turned on to make a call.</p></noscript>
     </div>
@@ -101,6 +112,6 @@
 
 <script src="js/main.js"></script>
 <script src="js/vendor/elevenlabs-client-1.41.0.js?v=2"></script>
-<script src="js/try-it.js?v=2"></script>
+<script src="js/try-it.js?v=3"></script>
 </body>
 </html>
