@@ -33,7 +33,7 @@ var ELEVENLABS_AGENT_ID = "agent_5601m9k3akw5e4xsdqzmnnkvwp8j";
 
   function add(who, text) {
     if (!text) return;
-    var empty = log.querySelector(".phone-captions-empty");
+    var empty = log.querySelector(".tp-captions-empty");
     if (empty) empty.remove();
     var p = document.createElement("p");
     p.className = "call-line" + (who === "me" ? " call-line--me" : "");
@@ -88,7 +88,7 @@ var ELEVENLABS_AGENT_ID = "agent_5601m9k3akw5e4xsdqzmnnkvwp8j";
     btn.disabled = true;
     showError("");
     heard = false;
-    log.innerHTML = '<p class="phone-captions-empty">Captions will show here.</p>';
+    log.innerHTML = '<p class="tp-captions-empty">Captions will show here.</p>';
     phone.setAttribute("data-state", "connecting");
     setStatus("calling…", "Calling", "Allow your microphone if your browser asks.");
     timer = setTimeout(function () {
