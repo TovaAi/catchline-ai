@@ -163,44 +163,42 @@
 <!-- =====================================================================
      HUBSPOT EMBEDDED FORM  ·  "Book a free demo"
      ---------------------------------------------------------------------
-     WHERE TO PASTE YOUR IDS:
-       1. In HubSpot go to Marketing → Forms, open the "Book a free demo"
-          form, click Share (or Embed) and copy the embed code it shows.
-       2. From that code, copy the portalId and formId values and paste
-          them below in place of YOUR_PORTAL_ID and YOUR_FORM_ID
-          (keep the quotation marks).
-       3. Only change region if HubSpot's code shows something other
-          than "na1" (for example "eu1").
-       4. Save and reload demo.html. When the HubSpot form loads it
-          appears inside <div id="hubspot-form"> and the styled fallback
-          form hides automatically.
-
-     Until real IDs are pasted (or if the HubSpot script is blocked),
-     the fallback form stays visible so the page still looks finished.
-     Tip: give the HubSpot form the same fields as the fallback:
-     name, email, company, business type, calls per week.
+     Catchline AI's own HubSpot account (portal 248380836, region na2).
+     The form shows inside <div id="hubspot-form">. Once HubSpot's form
+     has loaded, the styled fallback form hides. If HubSpot can't load
+     (blocked or offline), the fallback form stays so the page still works.
      ===================================================================== -->
-<script charset="utf-8" type="text/javascript" src="https://js.hsforms.net/forms/embed/v2.js"></script>
 <script>
   var HUBSPOT_FORM = {
-    region: "na1",
-    portalId: "YOUR_PORTAL_ID",   // <-- paste your HubSpot Portal ID here
-    formId: "YOUR_FORM_ID"        // <-- paste your HubSpot Form ID here
+    region: "na2",
+    portalId: "248380836",
+    formId: "20b38845-41bd-48d4-a35d-dc1ebd075d3e"
   };
 
   (function () {
-    var configured = HUBSPOT_FORM.portalId.indexOf("YOUR_") !== 0 &&
-                     HUBSPOT_FORM.formId.indexOf("YOUR_") !== 0;
-    if (!configured || !window.hbspt) return; // keep showing the fallback form
-    hbspt.forms.create({
-      region: HUBSPOT_FORM.region,
-      portalId: HUBSPOT_FORM.portalId,
-      formId: HUBSPOT_FORM.formId,
-      target: "#hubspot-form",
-      onFormReady: function () {
-        document.documentElement.classList.add("hs-ready"); // hides the fallback
+    var host = document.getElementById("hubspot-form");
+    if (!host) return;
+    var frame = document.createElement("div");
+    frame.className = "hs-form-frame";
+    frame.setAttribute("data-region", HUBSPOT_FORM.region);
+    frame.setAttribute("data-form-id", HUBSPOT_FORM.formId);
+    frame.setAttribute("data-portal-id", HUBSPOT_FORM.portalId);
+    host.appendChild(frame);
+
+    // Hide the fallback form as soon as HubSpot puts its form on the page.
+    var watch = new MutationObserver(function () {
+      if (frame.querySelector("iframe, form")) {
+        document.documentElement.classList.add("hs-ready");
+        watch.disconnect();
       }
     });
+    watch.observe(frame, { childList: true, subtree: true });
+
+    var s = document.createElement("script");
+    s.src = "https://js-" + HUBSPOT_FORM.region + ".hsforms.net/forms/embed/" + HUBSPOT_FORM.portalId + ".js";
+    s.defer = true;
+    s.onerror = function () { watch.disconnect(); host.removeChild(frame); };
+    document.body.appendChild(s);
   })();
 </script>
 <!-- ======================= END HUBSPOT EMBED ======================= -->
